@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Child Checker</title>
+     <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: italic;
+        }
+
+        input {
+            background-color: #111;
+            color: white;
+            border: 1px solid #333;
+            padding: 10px;
+            margin: 5px;
+        }
+
+        input:focus {
+            outline: none;
+            border: 1px solid rgb(0, 225, 255);
+            box-shadow: 0 0 10px rgb(0, 225, 255);
+        }
+        input:hover {
+            border: 1px solid rgb(0, 225, 255);
+            box-shadow: 0 0 10px rgb(0, 225, 255);
+        }
+
+        button {
+            padding: 10px;
+            background-color: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:focus {
+            outline: none;
+            background-color: rgb(0, 225, 255);
+        }
+        button:hover {
+            border: 1px solid rgb(0, 225, 255);
+        }
+        h1{
+            position: absolute ;
+            top: 27px ;
+            left: 648px ;
+        }
+        h1:hover {
+            text-shadow: 5px 0 10px rgb(0, 225, 255) ;
+        }
+        h2:hover {
+            text-shadow: 5px 0 10px rgb(0, 225, 255) ;
+        }
+    </style>
+</head>
+<body>
+    <h1>JavaScript injected File is : Assignment.js</h1>
+    <br>
+    <h2>Age Check for Big Games</h2>
+    <input type="number" id="age1">
+    <button onclick="checkAge1()">Check</button>
+
+    <h2>Age Check for Parents</h2>
+    <input type="number" id="age2">
+    <button onclick="checkAge2()">Check</button>
+
+    <h2>Height Check</h2>
+    <input type="number" id="height">
+    <button onclick="checkHeight()">Check</button>
+
+    <h2>Toys Check</h2>
+    <input type="number" id="toys">
+    <button onclick="checkToys()">Check</button>
+
+    <h2>Lucky Number Check</h2>
+    <input type="number" id="lucky">
+    <button onclick="checkLucky()">Check</button>
+
+    <h2>Secret Code Check</h2>
+    <input type="number" id="code">
+    <button onclick="checkCode()">Check</button>
+
+    <h2>Age Not Equal to 8</h2>
+    <input type="number" id="age3">
+    <button onclick="checkAge3()">Check</button>
+
+    <h2>Favorite Number Check</h2>
+    <input type="number" id="fav">
+    <button onclick="checkFav()">Check</button>
+    <script src="Assignment.js"></script>
+
+</body>
+</html>
